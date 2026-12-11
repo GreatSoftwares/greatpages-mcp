@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "br.com.greatpages/greatpages",
+  "title": "GreatPages",
+  "description": "Build, edit and publish landing pages, manage domains, and read leads and analytics on GreatPages.",
+  "version": "1.0.0",
+  "websiteUrl": "https://greatpages.com.br",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.greatpages.com.br/mcp"
+    }
+  ]
+}
