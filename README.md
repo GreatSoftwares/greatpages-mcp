@@ -4,6 +4,8 @@
 
 # GreatPages MCP Server
 
+[![AllMCPs](https://allmcps.com/api/badge/greatpages?style=shield)](https://allmcps.com/mcp/greatpages)
+
 Official remote [Model Context Protocol](https://modelcontextprotocol.io) server for [GreatPages](https://greatpages.com.br), the landing page builder.
 
 Connect Claude, ChatGPT, Cursor, VS Code or any MCP client to your GreatPages account and work on your pages by talking to your assistant.
