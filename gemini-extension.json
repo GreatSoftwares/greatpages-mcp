@@ -1,0 +1,11 @@
+{
+  "name": "greatpages",
+  "version": "1.0.1",
+  "description": "Build, edit and publish landing pages, manage domains, and read leads and analytics on GreatPages.",
+  "mcpServers": {
+    "greatpages": {
+      "httpUrl": "https://mcp.greatpages.com.br/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
