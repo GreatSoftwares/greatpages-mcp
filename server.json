@@ -3,12 +3,26 @@
   "name": "br.com.greatpages/greatpages",
   "title": "GreatPages",
   "description": "Build, edit and publish landing pages, manage domains, and read leads and analytics on GreatPages.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://greatpages.com.br",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://mcp.greatpages.com.br/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/GreatSoftwares/greatpages-mcp",
+    "source": "github",
+    "id": "1492991532"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/GreatSoftwares/greatpages-mcp/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
     }
   ]
 }
