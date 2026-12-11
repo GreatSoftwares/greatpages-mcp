@@ -94,6 +94,12 @@ claude mcp add --transport http greatpages https://mcp.greatpages.com.br/mcp
 }
 ```
 
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/GreatSoftwares/greatpages-mcp
+```
+
 ### Windsurf, Zed and other clients
 
 Use the same URL. If your client asks for a transport, choose `http` / `streamable-http` (not `sse` or `stdio`).
